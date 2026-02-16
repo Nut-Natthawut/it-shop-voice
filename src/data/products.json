@@ -1,0 +1,686 @@
+[
+  {
+    "sku": "KB-LOGI-K120",
+    "name": "Logitech K120 Keyboard",
+    "brand": "Logitech",
+    "category": "Keyboard",
+    "price": 399,
+    "stock": 18,
+    "warranty_months": 12,
+    "tags": [
+      "คีย์บอร์ด",
+      "usb",
+      "ทำงาน"
+    ]
+  },
+  {
+    "sku": "MS-LOGI-M185",
+    "name": "Logitech M185 Mouse",
+    "brand": "Logitech",
+    "category": "Mouse",
+    "price": 349,
+    "stock": 25,
+    "warranty_months": 12,
+    "tags": [
+      "เมาส์",
+      "ไร้สาย"
+    ]
+  },
+  {
+    "sku": "HD-SSD-1TB",
+    "name": "SSD NVMe 1TB Gen3",
+    "brand": "Generic",
+    "category": "Storage",
+    "price": 1890,
+    "stock": 7,
+    "warranty_months": 36,
+    "tags": [
+      "ssd",
+      "nvme",
+      "1tb"
+    ]
+  },
+  {
+    "sku": "HD-HDD-2TB",
+    "name": "HDD 2TB 3.5\"",
+    "brand": "Generic",
+    "category": "Storage",
+    "price": 1650,
+    "stock": 5,
+    "warranty_months": 24,
+    "tags": [
+      "hdd",
+      "2tb"
+    ]
+  },
+  {
+    "sku": "RAM-DDR4-16",
+    "name": "RAM DDR4 16GB 3200",
+    "brand": "Generic",
+    "category": "RAM",
+    "price": 1290,
+    "stock": 10,
+    "warranty_months": 36,
+    "tags": [
+      "ram",
+      "ddr4",
+      "16gb"
+    ]
+  },
+  {
+    "sku": "RTR-AX1800",
+    "name": "Wi-Fi Router AX1800",
+    "brand": "Generic",
+    "category": "Network",
+    "price": 1490,
+    "stock": 6,
+    "warranty_months": 24,
+    "tags": [
+      "router",
+      "wifi6"
+    ]
+  },
+  {
+    "sku": "MON-24FHD",
+    "name": "Monitor 24\" FHD 75Hz",
+    "brand": "Generic",
+    "category": "Monitor",
+    "price": 3290,
+    "stock": 4,
+    "warranty_months": 36,
+    "tags": [
+      "จอ",
+      "24นิ้ว",
+      "fhd"
+    ]
+  },
+  {
+    "sku": "HDP-USBC-7IN1",
+    "name": "USB-C Hub 7-in-1",
+    "brand": "Generic",
+    "category": "Accessory",
+    "price": 990,
+    "stock": 12,
+    "warranty_months": 12,
+    "tags": [
+      "hub",
+      "usb-c",
+      "hdmi"
+    ]
+  },
+  {
+    "sku": "CB-LAN-10M",
+    "name": "LAN Cable CAT6 10m",
+    "brand": "Generic",
+    "category": "Cable",
+    "price": 120,
+    "stock": 40,
+    "warranty_months": 0,
+    "tags": [
+      "สายแลน",
+      "cat6"
+    ]
+  },
+  {
+    "sku": "CAM-1080P",
+    "name": "Webcam 1080p",
+    "brand": "Generic",
+    "category": "Accessory",
+    "price": 790,
+    "stock": 9,
+    "warranty_months": 12,
+    "tags": [
+      "เว็บแคม",
+      "เรียนออนไลน์"
+    ]
+  },
+  {
+    "sku": "HS-USB",
+    "name": "USB Headset",
+    "brand": "Generic",
+    "category": "Audio",
+    "price": 650,
+    "stock": 8,
+    "warranty_months": 12,
+    "tags": [
+      "หูฟัง",
+      "ไมค์",
+      "usb"
+    ]
+  },
+  {
+    "sku": "UPS-650VA",
+    "name": "UPS 650VA",
+    "brand": "Generic",
+    "category": "Power",
+    "price": 2190,
+    "stock": 3,
+    "warranty_months": 24,
+    "tags": [
+      "ups",
+      "สำรองไฟ"
+    ]
+  },
+  {
+    "sku": "KB-LOGI-G213",
+    "name": "Logitech G213",
+    "brand": "Logitech",
+    "category": "Keyboard",
+    "price": 1590,
+    "stock": 8,
+    "warranty_months": 24,
+    "tags": [
+      "gaming",
+      "rgb"
+    ]
+  },
+  {
+    "sku": "KB-RAZER-BW3",
+    "name": "Razer BlackWidow V3",
+    "brand": "Razer",
+    "category": "Keyboard",
+    "price": 3590,
+    "stock": 5,
+    "warranty_months": 24,
+    "tags": [
+      "mechanical"
+    ]
+  },
+  {
+    "sku": "KB-KEYCHRON-K6",
+    "name": "Keychron K6",
+    "brand": "Keychron",
+    "category": "Keyboard",
+    "price": 2790,
+    "stock": 6,
+    "warranty_months": 12,
+    "tags": [
+      "wireless",
+      "mechanical"
+    ]
+  },
+  {
+    "sku": "MS-LOGI-G502",
+    "name": "Logitech G502",
+    "brand": "Logitech",
+    "category": "Mouse",
+    "price": 1890,
+    "stock": 12,
+    "warranty_months": 24,
+    "tags": [
+      "dpi",
+      "gaming"
+    ]
+  },
+  {
+    "sku": "MS-RAZER-VIPER",
+    "name": "Razer Viper Mini",
+    "brand": "Razer",
+    "category": "Mouse",
+    "price": 990,
+    "stock": 15,
+    "warranty_months": 24,
+    "tags": [
+      "gaming"
+    ]
+  },
+  {
+    "sku": "MS-STEEL-RIVAL3",
+    "name": "SteelSeries Rival 3",
+    "brand": "SteelSeries",
+    "category": "Mouse",
+    "price": 990,
+    "stock": 10,
+    "warranty_months": 24,
+    "tags": [
+      "rgb"
+    ]
+  },
+  {
+    "sku": "HEAD-HYPERX-C2",
+    "name": "HyperX Cloud II",
+    "brand": "HyperX",
+    "category": "Audio",
+    "price": 2990,
+    "stock": 6,
+    "warranty_months": 24,
+    "tags": [
+      "7.1",
+      "mic"
+    ]
+  },
+  {
+    "sku": "HEAD-RAZER-KRAKEN",
+    "name": "Razer Kraken X",
+    "brand": "Razer",
+    "category": "Audio",
+    "price": 1590,
+    "stock": 9,
+    "warranty_months": 24,
+    "tags": [
+      "gaming"
+    ]
+  },
+  {
+    "sku": "HEAD-SONY-WH1000",
+    "name": "Sony WH-1000XM4",
+    "brand": "Sony",
+    "category": "Audio",
+    "price": 9990,
+    "stock": 3,
+    "warranty_months": 12,
+    "tags": [
+      "bluetooth",
+      "nc"
+    ]
+  },
+  {
+    "sku": "MON-ASUS-TUF24",
+    "name": "ASUS TUF 24\"",
+    "brand": "ASUS",
+    "category": "Monitor",
+    "price": 6490,
+    "stock": 4,
+    "warranty_months": 36,
+    "tags": [
+      "165hz"
+    ]
+  },
+  {
+    "sku": "MON-LG-27GL850",
+    "name": "LG 27GL850",
+    "brand": "LG",
+    "category": "Monitor",
+    "price": 10900,
+    "stock": 3,
+    "warranty_months": 36,
+    "tags": [
+      "qhd"
+    ]
+  },
+  {
+    "sku": "MON-SAMSUNG-G5",
+    "name": "Samsung Odyssey G5",
+    "brand": "Samsung",
+    "category": "Monitor",
+    "price": 8990,
+    "stock": 5,
+    "warranty_months": 36,
+    "tags": [
+      "144hz"
+    ]
+  },
+  {
+    "sku": "CPU-I5-12400",
+    "name": "Intel i5 12400",
+    "brand": "Intel",
+    "category": "CPU",
+    "price": 6390,
+    "stock": 7,
+    "warranty_months": 36,
+    "tags": [
+      "6core"
+    ]
+  },
+  {
+    "sku": "CPU-I7-12700",
+    "name": "Intel i7 12700",
+    "brand": "Intel",
+    "category": "CPU",
+    "price": 10900,
+    "stock": 5,
+    "warranty_months": 36,
+    "tags": [
+      "12core"
+    ]
+  },
+  {
+    "sku": "CPU-R5-5600",
+    "name": "Ryzen 5 5600",
+    "brand": "AMD",
+    "category": "CPU",
+    "price": 5890,
+    "stock": 6,
+    "warranty_months": 36,
+    "tags": [
+      "zen3"
+    ]
+  },
+  {
+    "sku": "GPU-RTX3060",
+    "name": "RTX 3060",
+    "brand": "ASUS",
+    "category": "GPU",
+    "price": 11900,
+    "stock": 3,
+    "warranty_months": 36,
+    "tags": [
+      "rtx"
+    ]
+  },
+  {
+    "sku": "GPU-RTX4060",
+    "name": "RTX 4060",
+    "brand": "Gigabyte",
+    "category": "GPU",
+    "price": 13900,
+    "stock": 2,
+    "warranty_months": 36,
+    "tags": [
+      "dlss3"
+    ]
+  },
+  {
+    "sku": "GPU-RX6600",
+    "name": "RX 6600",
+    "brand": "MSI",
+    "category": "GPU",
+    "price": 8900,
+    "stock": 4,
+    "warranty_months": 36,
+    "tags": [
+      "amd"
+    ]
+  },
+  {
+    "sku": "RAM-COR-16",
+    "name": "Corsair 16GB",
+    "brand": "Corsair",
+    "category": "RAM",
+    "price": 1590,
+    "stock": 15,
+    "warranty_months": 36,
+    "tags": [
+      "ddr4"
+    ]
+  },
+  {
+    "sku": "RAM-KING-32",
+    "name": "Kingston 32GB",
+    "brand": "Kingston",
+    "category": "RAM",
+    "price": 2990,
+    "stock": 6,
+    "warranty_months": 36,
+    "tags": [
+      "rgb"
+    ]
+  },
+  {
+    "sku": "SSD-SAM-980",
+    "name": "Samsung 980 1TB",
+    "brand": "Samsung",
+    "category": "Storage",
+    "price": 2390,
+    "stock": 8,
+    "warranty_months": 60,
+    "tags": [
+      "nvme"
+    ]
+  },
+  {
+    "sku": "SSD-WD-SN570",
+    "name": "WD SN570 1TB",
+    "brand": "WD",
+    "category": "Storage",
+    "price": 2190,
+    "stock": 9,
+    "warranty_months": 60,
+    "tags": [
+      "nvme"
+    ]
+  },
+  {
+    "sku": "HDD-SEAG-2TB",
+    "name": "Seagate 2TB",
+    "brand": "Seagate",
+    "category": "Storage",
+    "price": 1790,
+    "stock": 7,
+    "warranty_months": 24,
+    "tags": [
+      "hdd"
+    ]
+  },
+  {
+    "sku": "CASE-NZXT-H510",
+    "name": "NZXT H510",
+    "brand": "NZXT",
+    "category": "Chassis",
+    "price": 2790,
+    "stock": 5,
+    "warranty_months": 24,
+    "tags": [
+      "atx"
+    ]
+  },
+  {
+    "sku": "CASE-CM-MB520",
+    "name": "CM MB520",
+    "brand": "CoolerMaster",
+    "category": "Chassis",
+    "price": 2590,
+    "stock": 4,
+    "warranty_months": 24,
+    "tags": [
+      "rgb"
+    ]
+  },
+  {
+    "sku": "PSU-SS-650",
+    "name": "Seasonic 650W",
+    "brand": "Seasonic",
+    "category": "Power",
+    "price": 3290,
+    "stock": 6,
+    "warranty_months": 60,
+    "tags": [
+      "gold"
+    ]
+  },
+  {
+    "sku": "PSU-COR-750",
+    "name": "Corsair RM750",
+    "brand": "Corsair",
+    "category": "Power",
+    "price": 4590,
+    "stock": 4,
+    "warranty_months": 60,
+    "tags": [
+      "modular"
+    ]
+  },
+  {
+    "sku": "ROUTER-AX3000",
+    "name": "TP-Link AX3000",
+    "brand": "TP-Link",
+    "category": "Network",
+    "price": 2290,
+    "stock": 7,
+    "warranty_months": 36,
+    "tags": [
+      "wifi6"
+    ]
+  },
+  {
+    "sku": "ROUTER-ASUS-AX55",
+    "name": "ASUS AX55",
+    "brand": "ASUS",
+    "category": "Network",
+    "price": 2490,
+    "stock": 5,
+    "warranty_months": 36,
+    "tags": [
+      "wifi6"
+    ]
+  },
+  {
+    "sku": "CAM-LOGI-C922",
+    "name": "Logitech C922",
+    "brand": "Logitech",
+    "category": "Accessory",
+    "price": 2990,
+    "stock": 5,
+    "warranty_months": 24,
+    "tags": [
+      "stream"
+    ]
+  },
+  {
+    "sku": "MIC-ELGATO-W1",
+    "name": "Elgato Wave 1",
+    "brand": "Elgato",
+    "category": "Audio",
+    "price": 3490,
+    "stock": 4,
+    "warranty_months": 24,
+    "tags": [
+      "studio"
+    ]
+  },
+  {
+    "sku": "PAD-QCK-L",
+    "name": "QcK Large",
+    "brand": "SteelSeries",
+    "category": "Accessory",
+    "price": 690,
+    "stock": 20,
+    "warranty_months": 0,
+    "tags": [
+      "mousepad"
+    ]
+  },
+  {
+    "sku": "CTRL-F310",
+    "name": "Logitech F310",
+    "brand": "Logitech",
+    "category": "Gaming",
+    "price": 990,
+    "stock": 11,
+    "warranty_months": 12,
+    "tags": [
+      "controller"
+    ]
+  },
+  {
+    "sku": "UPS-APC-800",
+    "name": "APC 800VA",
+    "brand": "APC",
+    "category": "Power",
+    "price": 2790,
+    "stock": 4,
+    "warranty_months": 24,
+    "tags": [
+      "backup"
+    ]
+  },
+  {
+    "sku": "LAN-CAT6-10M",
+    "name": "LAN 10m",
+    "brand": "Generic",
+    "category": "Cable",
+    "price": 120,
+    "stock": 40,
+    "warranty_months": 0,
+    "tags": [
+      "cat6"
+    ]
+  },
+  {
+    "sku": "HUB-USBC-7IN1",
+    "name": "USB-C Hub",
+    "brand": "Baseus",
+    "category": "Accessory",
+    "price": 990,
+    "stock": 12,
+    "warranty_months": 12,
+    "tags": [
+      "hdmi"
+    ]
+  },
+  {
+    "sku": "WEBCAM-A4TECH",
+    "name": "A4Tech Webcam",
+    "brand": "A4Tech",
+    "category": "Accessory",
+    "price": 690,
+    "stock": 14,
+    "warranty_months": 12,
+    "tags": [
+      "1080p"
+    ]
+  },
+  {
+    "sku": "PRINTER-HP-2775",
+    "name": "HP DeskJet 2775",
+    "brand": "HP",
+    "category": "Printer",
+    "price": 1990,
+    "stock": 5,
+    "warranty_months": 12,
+    "tags": [
+      "inkjet"
+    ]
+  },
+  {
+    "sku": "SCANNER-CANO-LIDE",
+    "name": "Canon Lide 300",
+    "brand": "Canon",
+    "category": "Scanner",
+    "price": 2890,
+    "stock": 3,
+    "warranty_months": 12,
+    "tags": [
+      "usb"
+    ]
+  },
+  {
+    "sku": "NOTE-ACER-A5",
+    "name": "Acer Aspire 5",
+    "brand": "Acer",
+    "category": "Laptop",
+    "price": 18900,
+    "stock": 4,
+    "warranty_months": 24,
+    "tags": [
+      "i5",
+      "ssd"
+    ]
+  },
+  {
+    "sku": "NOTE-ASUS-VIVO",
+    "name": "Asus VivoBook",
+    "brand": "ASUS",
+    "category": "Laptop",
+    "price": 17900,
+    "stock": 5,
+    "warranty_months": 24,
+    "tags": [
+      "office"
+    ]
+  },
+  {
+    "sku": "TAB-IPAD9",
+    "name": "iPad Gen 9",
+    "brand": "Apple",
+    "category": "Tablet",
+    "price": 12900,
+    "stock": 6,
+    "warranty_months": 12,
+    "tags": [
+      "ios"
+    ]
+  },
+  {
+    "sku": "TAB-SAM-A8",
+    "name": "Samsung Tab A8",
+    "brand": "Samsung",
+    "category": "Tablet",
+    "price": 8900,
+    "stock": 7,
+    "warranty_months": 12,
+    "tags": [
+      "android"
+    ]
+  }
+]
